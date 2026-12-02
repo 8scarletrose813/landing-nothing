@@ -1,0 +1,10 @@
+@use 'sass:map';
+@use '../1-settings/tokens' as *;
+
+@mixin mq($bp) {
+  @if map.has-key($breakpoints, $bp) {
+    @media (min-width: map.get($breakpoints, $bp)) {
+      @content;
+    }
+  }
+}
