@@ -11,6 +11,7 @@ export default defineConfig(({ command }) => ({
       },
     }),
     pug({
+      doctype: 'html',
       root: './src',
     }),
   ],
