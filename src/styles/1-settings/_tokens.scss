@@ -5,18 +5,16 @@ $breakpoints: (
 
 // Colors
 $color-bg: #fff;
-$color-surface: #f0f3f4;
-$color-text: #3a3a3c;
-$color-text-muted: #666a6e;
-$color-text-light: #9aa0a6;
-$color-accent: #f95858;
-$color-accent-alt: #2cd5c4;
-$color-border: #e1e5e8;
-$color-border-strong: #b9bec3;
+$color-surface: #f8f8fa;
+$color-surface-alt: #f0f1f4;
+$color-text: #292929;
+$color-dark: #191919;
+$color-muted: #7e7e83;
+$color-placeholder: #9393a3;
 
 // Typography
-$font-heading: 'Oswald', sans-serif;
-$font-body: 'Open Sans', sans-serif;
+$font-heading: 'Space Grotesk', sans-serif;
+$font-body: 'Space Mono', monospace;
 
 // Grid
 $grid-cols-sm: 2;
