@@ -1,0 +1,40 @@
+@use '../1-settings/tokens' as *;
+@use '../2-tools/functions' as *;
+
+.c-field {
+  width: 100%;
+  padding: rem(14) rem(16);
+  border: 1px solid transparent;
+  border-radius: rem(8);
+  background-color: $color-surface;
+  color: $color-text;
+  font-family: $font-body;
+  font-size: rem(14);
+  line-height: 1.4;
+  transition:
+    border-color $transition-base,
+    background-color $transition-base;
+
+  &::placeholder {
+    color: $color-muted;
+  }
+
+  &:hover {
+    border-color: #d5d7de;
+  }
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    border-color: $color-text;
+  }
+
+  &:not(:placeholder-shown) {
+    color: $color-text;
+  }
+}
+
+.c-field--textarea {
+  min-height: rem(148);
+  resize: vertical;
+}

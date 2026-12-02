@@ -1,0 +1,44 @@
+@use '../1-settings/tokens' as *;
+@use '../2-tools/functions' as *;
+
+.c-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: rem(56);
+  padding-inline: rem(48);
+  border: 2px solid $color-text;
+  border-radius: rem(8);
+  background-color: $color-text;
+  color: $color-bg;
+  font-family: $font-heading;
+  font-size: rem(16);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color $transition-base,
+    color $transition-base,
+    border-color $transition-base;
+
+  &:hover {
+    background-color: $color-surface;
+    color: $color-text;
+    border-color: $color-surface-alt;
+  }
+
+  &:active {
+    background-color: $color-dark;
+    color: $color-bg;
+    border-color: $color-dark;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 3px;
+  }
+}
+
+.c-button--full {
+  width: 100%;
+}
