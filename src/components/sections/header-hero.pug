@@ -6,7 +6,8 @@ header.c-header
       a.c-header__phone(href='tel:+12345555555', aria-label='Call +1 234 5555-55-55')
         span.c-header__phone-text +1 234 5555-55-55
         +icon-phone
-      label.c-header__burger(for='menu-toggle', aria-label='Open menu', tabindex='0')
+      label.c-header__burger(for='menu-toggle', tabindex='0')
+        span.u-visually-hidden Open menu
         +icon-burger
 
 aside.c-menu(aria-label='Mobile and desktop navigation')
@@ -14,7 +15,8 @@ aside.c-menu(aria-label='Mobile and desktop navigation')
     .c-menu__top
       a.c-menu__logo(href='#', aria-label='Nothing Home')
         +icon-logo
-      label.c-menu__close(for='menu-toggle', aria-label='Close menu', tabindex='0')
+      label.c-menu__close(for='menu-toggle', tabindex='0')
+        span.u-visually-hidden Close menu
         +icon-close
     nav.c-menu__nav
       ul.c-menu__list
