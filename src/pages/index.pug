@@ -1,9 +1,16 @@
+include ../data/nothing
+include ../mixins/picture
+include ../mixins/icons
+
 doctype html
 html(lang='en')
   head
     meta(charset='UTF-8')
     meta(name='viewport', content='width=device-width, initial-scale=1.0')
-    meta(name='description', content='Nothing — Bring tech back to life')
+    meta(
+      name='description',
+      content='Nothing — Bring joy back to the everyday. Phone (1), Ear (2), Ear (stick) and accessories.'
+    )
     title Nothing
     link(rel='preconnect', href='https://fonts.googleapis.com')
     link(rel='preconnect', href='https://fonts.gstatic.com', crossorigin)
@@ -13,6 +20,10 @@ html(lang='en')
     )
     link(rel='stylesheet', href='/src/styles/main.scss')
   body
+    input#menu-toggle.c-menu-toggle.u-visually-hidden(type='checkbox', aria-hidden='true')
+    include ../components/sections/header-hero
     main
-      .o-container
-        h1 Nothing — Токени та шрифти підключено!
+      include ../components/sections/recommended
+      include ../components/sections/categories
+      include ../components/sections/banner-about
+    include ../components/sections/contact

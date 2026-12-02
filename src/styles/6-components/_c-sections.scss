@@ -1,0 +1,282 @@
+@use '../1-settings/tokens' as *;
+@use '../2-tools/functions' as *;
+@use '../2-tools/mixins' as *;
+
+.c-section {
+  padding-block: rem(48);
+
+  @include mq(md) {
+    padding-block: rem(60);
+  }
+
+  @include mq(xl) {
+    padding-block: rem(60);
+  }
+}
+
+.c-section__title {
+  margin-bottom: rem(48);
+  font-size: rem(32);
+
+  @include mq(md) {
+    font-size: rem(40);
+  }
+
+  @include mq(xl) {
+    font-size: rem(48);
+  }
+}
+
+.c-recommended {
+  row-gap: rem(40);
+}
+
+.c-recommended__item {
+  grid-column: 1 / -1;
+
+  @include mq(md) {
+    grid-column: 2 / 6;
+  }
+
+  @include mq(xl) {
+    grid-column: span 4;
+  }
+}
+
+.c-product-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.c-product-card__media {
+  margin-bottom: rem(24);
+  background-color: $color-surface;
+  overflow: hidden;
+}
+
+.c-product-card__img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+
+  .c-product-card:hover & {
+    transform: scale(1.04);
+  }
+}
+
+.c-product-card__title {
+  margin-bottom: rem(8);
+  font-size: rem(18);
+}
+
+.c-product-card__desc {
+  margin-bottom: rem(12);
+  font-size: rem(16);
+}
+
+.c-product-card__price {
+  margin-top: auto;
+  font-family: $font-heading;
+  font-size: rem(16);
+  font-weight: 700;
+}
+
+.c-categories {
+  display: flex;
+  flex-direction: column;
+  gap: rem(40);
+  margin-bottom: rem(40);
+
+  @include mq(md) {
+    gap: rem(56);
+    margin-bottom: rem(56);
+  }
+}
+
+.c-category__grid {
+  margin-bottom: rem(16);
+}
+
+.c-category__photo {
+  grid-column: span 1;
+  overflow: hidden;
+
+  @include mq(md) {
+    grid-column: span 3;
+  }
+}
+
+.c-category__photo--wide {
+  @include mq(xl) {
+    grid-column: span 8;
+  }
+}
+
+.c-category__photo--narrow {
+  @include mq(xl) {
+    grid-column: span 4;
+  }
+}
+
+.c-category__img {
+  width: 100%;
+  height: rem(130);
+  object-fit: cover;
+  transition: transform 0.4s ease;
+
+  @include mq(md) {
+    height: rem(184);
+  }
+
+  @include mq(xl) {
+    height: rem(324);
+  }
+
+  .c-category:hover & {
+    transform: scale(1.03);
+  }
+}
+
+.c-category__title {
+  font-size: rem(18);
+
+  @include mq(md) {
+    font-size: rem(24);
+  }
+}
+
+.c-categories__action {
+  @include mq(md) {
+    max-width: rem(288);
+  }
+
+  @include mq(xl) {
+    max-width: rem(324);
+  }
+}
+
+.c-banner {
+  margin-block: rem(48);
+
+  @include mq(md) {
+    margin-block: rem(60);
+  }
+}
+
+.c-banner__img {
+  width: 100%;
+  height: rem(200);
+  object-fit: cover;
+
+  @include mq(md) {
+    height: rem(400);
+  }
+
+  @include mq(xl) {
+    height: rem(460);
+  }
+}
+
+.c-about__title {
+  grid-column: 1 / -1;
+  margin-bottom: rem(24);
+
+  @include mq(md) {
+    grid-column: 1 / 4;
+    margin-bottom: 0;
+  }
+
+  @include mq(xl) {
+    grid-column: 1 / 6;
+  }
+}
+
+.c-about__content {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: rem(20);
+
+  @include mq(md) {
+    grid-column: 4 / 7;
+  }
+
+  @include mq(xl) {
+    grid-column: 7 / 13;
+  }
+}
+
+.c-contact {
+  padding-bottom: rem(64);
+
+  @include mq(xl) {
+    padding-bottom: rem(120);
+  }
+}
+
+.c-contact__grid {
+  row-gap: rem(48);
+}
+
+.c-contact__form {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: rem(16);
+
+  @include mq(md) {
+    grid-column: 1 / 4;
+  }
+
+  @include mq(xl) {
+    grid-column: 1 / 6;
+  }
+}
+
+.c-contact__submit {
+  margin-top: rem(16);
+}
+
+.c-contact__info {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: rem(24);
+  font-style: normal;
+
+  @include mq(md) {
+    grid-column: 4 / 7;
+  }
+
+  @include mq(xl) {
+    grid-column: 7 / 12;
+  }
+}
+
+.c-contact__group {
+  display: flex;
+  flex-direction: column;
+  gap: rem(8);
+}
+
+.c-contact__label {
+  color: $color-placeholder;
+  font-size: rem(14);
+}
+
+.c-contact__value {
+  color: $color-text;
+  font-size: rem(16);
+  text-decoration: none;
+  transition: opacity $transition-base;
+
+  &:hover {
+    opacity: 0.7;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 4px;
+  }
+}

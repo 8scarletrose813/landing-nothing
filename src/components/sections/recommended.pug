@@ -1,0 +1,17 @@
+section#recommended.c-section
+  .o-container
+    h2.c-section__title Recommended
+    .o-grid.c-recommended
+      each product in products
+        article.c-product-card.c-recommended__item
+          .c-product-card__media
+            +picture(
+              product.image,
+              product.alt,
+              '(min-width: 1260px) 33vw, (min-width: 744px) 66vw, 100vw',
+              400,
+              400,
+            ).c-product-card__img
+          h3.c-product-card__title= product.title
+          p.c-product-card__desc= product.desc
+          p.c-product-card__price= product.price

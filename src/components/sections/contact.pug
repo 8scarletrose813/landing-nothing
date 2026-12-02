@@ -1,0 +1,51 @@
+footer#contact.c-section.c-contact
+  .o-container
+    h2.c-section__title Contact us
+    .o-grid.c-contact__grid
+      form.c-contact__form(action='#contact', method='post')
+        label.u-visually-hidden(for='contact-name') Name
+        input#contact-name.c-field.c-contact__field(
+          type='text',
+          name='name',
+          placeholder='Name',
+          autocomplete='name',
+          required
+        )
+
+        label.u-visually-hidden(for='contact-email') Email
+        input#contact-email.c-field.c-contact__field(
+          type='email',
+          name='email',
+          placeholder='Email',
+          autocomplete='email',
+          required
+        )
+
+        label.u-visually-hidden(for='contact-message') Message
+        textarea#contact-message.c-field.c-field--textarea.c-contact__field(
+          name='message',
+          placeholder='Message',
+          required
+        )
+
+        button.c-button.c-button--full.c-contact__submit(type='submit') Send
+
+      address.c-contact__info
+        .c-contact__group
+          span.c-contact__label Phone
+          a.c-contact__value(href='tel:+12345555555') +1 234 5555-55-55
+        .c-contact__group
+          span.c-contact__label Email
+          a.c-contact__value(href='mailto:hello@nothing.com') hello@nothing.com
+        .c-contact__group
+          span.c-contact__label Address
+          a.c-contact__value(
+            href='https://maps.google.com/?q=400+first+ave+suite+700+Minneapolis+MN+55401',
+            target='_blank',
+            rel='noopener noreferrer'
+          )
+            | 400 first ave.
+            br
+            | suite 700
+            br
+            | Minneapolis, MN 55401

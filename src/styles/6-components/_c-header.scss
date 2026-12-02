@@ -1,0 +1,96 @@
+@use '../1-settings/tokens' as *;
+@use '../2-tools/functions' as *;
+@use '../2-tools/mixins' as *;
+
+.c-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 20;
+  width: 100%;
+  padding-block: rem(24);
+
+  @include mq(md) {
+    padding-block: rem(36);
+  }
+}
+
+.c-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.c-header__logo {
+  color: $color-text;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 4px;
+  }
+}
+
+.c-header__actions {
+  display: flex;
+  align-items: center;
+  gap: rem(24);
+
+  @include mq(md) {
+    gap: rem(32);
+  }
+}
+
+.c-header__phone-text {
+  display: none;
+  font-family: $font-heading;
+  font-size: rem(12);
+  font-weight: 700;
+  letter-spacing: rem(2);
+  opacity: 0;
+  transform: translateX(rem(8));
+  transition:
+    opacity $transition-base,
+    transform $transition-base;
+
+  @include mq(xl) {
+    display: inline-block;
+  }
+}
+
+.c-header__phone {
+  display: inline-flex;
+  align-items: center;
+  gap: rem(12);
+  color: $color-text;
+  text-decoration: none;
+
+  &:hover .c-header__phone-text,
+  &:focus-visible .c-header__phone-text {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 4px;
+  }
+}
+
+.c-header__burger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: $color-text;
+  cursor: pointer;
+  transition: transform $transition-base;
+
+  &:hover {
+    transform: scaleX(0.85);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-text;
+    outline-offset: 4px;
+  }
+}
